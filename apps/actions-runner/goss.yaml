@@ -1,0 +1,26 @@
+file:
+  /home/runner/run.sh:
+    exists: true
+    mode: "0755"
+    owner: runner
+  /opt/hostedtoolcache:
+    exists: true
+    owner: runner
+user:
+  runner:
+    exists: true
+    uid: 1001
+command:
+  /home/runner/bin/Runner.Listener --version:
+    exit-status: 0
+    timeout: 60000
+  sudo -n id -u:
+    exit-status: 0
+    stdout: ["0"]
+  grep VERSION_ID /etc/os-release:
+    exit-status: 0
+    stdout: ["26.04"]
+  node --version:
+    exit-status: 0
+  gh --version:
+    exit-status: 0
