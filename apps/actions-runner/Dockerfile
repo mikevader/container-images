@@ -1,6 +1,6 @@
 # GitHub Actions runner for Actions Runner Controller (ARC), approximating GitHub's
 # hosted ubuntu-26.04 image: act-26.04 tools + the runner binary. No Docker daemon.
-FROM ghcr.io/catthehacker/ubuntu:act-26.04@sha256:236e7ea23d16ad5a5cff06d8092a0586eba4e99c6dd75b4ca825ac843e9ad554
+FROM ghcr.io/catthehacker/ubuntu:act-26.04@sha256:fb2e02e3d5872d9ddeced2354398275cd8558608698d7b65dff76b9ddb4506da
 
 ARG VERSION
 ARG TARGETARCH
